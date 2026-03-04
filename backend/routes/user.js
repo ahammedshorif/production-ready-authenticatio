@@ -1,12 +1,10 @@
 import express from "express";
+import { resisterUser } from "../controllers/user.js";
 
 const router = express.Router();
 
-router.get("/test",(req,res)=>{
-    console.log("hello /test");
-    res.json({
-        mes:"hello test"
-    })
-})
+
+
+router.post("/register", resisterUser);
 
 export default router;
